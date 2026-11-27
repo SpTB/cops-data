@@ -1,0 +1,484 @@
+{
+  "schema": "cops-raw-human-data-snapshot-v1",
+  "snapshot_date": "2026-11-27",
+  "created_utc": "2026-11-27T21:32:33.898292+00:00",
+  "source_root": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human",
+  "destination_root": "data/human",
+  "file_count": 72,
+  "total_bytes": 376641329,
+  "participant_folders": [
+    "t001",
+    "t002",
+    "t004"
+  ],
+  "file_extensions": {
+    ".edf": 30,
+    ".mat": 41,
+    ".7z": 1
+  },
+  "directory_paths": [
+    "data/human/t001",
+    "data/human/t002",
+    "data/human/t004",
+    "data/human/t004/2026.11.25",
+    "data/human/t004/2026.11.25/edf",
+    "data/human/t004/2026.11.25/experimental",
+    "data/human/t004/2026.11.25/t004_12.42.EyeCal",
+    "data/human/t004/2026.11.25/t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1",
+    "data/human/t004/2026.11.25/t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice",
+    "data/human/t004/2026.11.25/t004_14.49.EyeCal",
+    "data/human/t004/2026.11.25/t004_14.58.EyeCal",
+    "data/human/t004/2026.11.25/t004_14.59.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1",
+    "data/human/t004/2026.11.25/t004_15.02.EyeCal",
+    "data/human/t004/2026.11.25/t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1",
+    "data/human/t004/2026.11.25/t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice",
+    "data/human/t004/2026.11.25/t004_15.24.EyeCal",
+    "data/human/t004/2026.11.25/t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1",
+    "data/human/t004/2026.11.25/t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice",
+    "data/human/t004/2026.11.25/t004_15.50.EyeCal",
+    "data/human/t004/2026.11.25/t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1",
+    "data/human/t004/2026.11.25/t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice",
+    "data/human/t004/2026.11.25/t004_16.21.EyeCal",
+    "data/human/t004/2026.11.25/t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1",
+    "data/human/t004/2026.11.25/t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice",
+    "data/human/t004/2026.11.25/t004_17.15.EyeCal",
+    "data/human/t004/2026.11.25/t004_17.25.EyeCal",
+    "data/human/t004/2026.11.25/t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1",
+    "data/human/t004/2026.11.25/t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice"
+  ],
+  "copy_policy": "Complete byte-identical snapshot, including duplicates, companions, practice files and archive; original files unchanged.",
+  "files": [
+    {
+      "path": "data/human/t001/11231532.edf",
+      "source_relative_path": "t001/11231532.edf",
+      "bytes": 13348243,
+      "sha256": "79e61e117432ed57968b01be5adb7e2b2a1ed99e110fa3a4a91d4bfe44dc21a6"
+    },
+    {
+      "path": "data/human/t001/11231617.edf",
+      "source_relative_path": "t001/11231617.edf",
+      "bytes": 12245199,
+      "sha256": "35eaac7ca9fffef674575549355dff68a6eda14de9676ae71dc535da9fb70811"
+    },
+    {
+      "path": "data/human/t001/dailyLog.mat",
+      "source_relative_path": "t001/dailyLog.mat",
+      "bytes": 10498,
+      "sha256": "72b4d65c824590c2f62e601f0d1fcab71eb75bc73c05e529ba108d59271709e2"
+    },
+    {
+      "path": "data/human/t001/t001_16.16.EyeCal.edf",
+      "source_relative_path": "t001/t001_16.16.EyeCal.edf",
+      "bytes": 472643,
+      "sha256": "283995b546912ec6577051a9ad5cfcdeb6d1054dc05432549d7875565e9184b4"
+    },
+    {
+      "path": "data/human/t001/t001_16.16.EyeCal.mat",
+      "source_relative_path": "t001/t001_16.16.EyeCal.mat",
+      "bytes": 613123,
+      "sha256": "ea3f2f8b03c00953efa11c0434d507e86b31d033373b016d0f7458284d9adae9"
+    },
+    {
+      "path": "data/human/t001/t001_16.17.t151_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "source_relative_path": "t001/t001_16.17.t151_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 12245199,
+      "sha256": "35eaac7ca9fffef674575549355dff68a6eda14de9676ae71dc535da9fb70811"
+    },
+    {
+      "path": "data/human/t001/t001_16.17.t151_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "source_relative_path": "t001/t001_16.17.t151_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 20944977,
+      "sha256": "48d2a020a3d62313d6a9888bce6aef6a7687f23b1c1dde662042f791a2cef624"
+    },
+    {
+      "path": "data/human/t001/t01_15.31.EyeCal.edf",
+      "source_relative_path": "t001/t01_15.31.EyeCal.edf",
+      "bytes": 492448,
+      "sha256": "61598783ad2bc08c12775aef565ee7acfeb4e6f6e6357af54d74cd8cfdd5bc47"
+    },
+    {
+      "path": "data/human/t001/t01_15.31.EyeCal.mat",
+      "source_relative_path": "t001/t01_15.31.EyeCal.mat",
+      "bytes": 547112,
+      "sha256": "c55930e27abcdf1f38dde310ddb1260ea8fea36be383faeb64e50bce6e8c5ada"
+    },
+    {
+      "path": "data/human/t001/t01_15.32.t143_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1(1).mat",
+      "source_relative_path": "t001/t01_15.32.t143_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1(1).mat",
+      "bytes": 17171656,
+      "sha256": "321c76ff8161406437514bca7ce60a79093b62ff9f6d06f1518da5a985fe3eb9"
+    },
+    {
+      "path": "data/human/t001/t01_15.32.t143_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "source_relative_path": "t001/t01_15.32.t143_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 13348243,
+      "sha256": "79e61e117432ed57968b01be5adb7e2b2a1ed99e110fa3a4a91d4bfe44dc21a6"
+    },
+    {
+      "path": "data/human/t001/t01_15.32.t143_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "source_relative_path": "t001/t01_15.32.t143_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 17170823,
+      "sha256": "0aa942c91bd5ede5fa862b2c5c2c788f709d9a2f0b58c33a0d5005811c661245"
+    },
+    {
+      "path": "data/human/t001/t01_15.45.EyeCal.mat",
+      "source_relative_path": "t001/t01_15.45.EyeCal.mat",
+      "bytes": 603479,
+      "sha256": "00c9cc113ef080e4924ead68094858526b976310e079abdcdccebe0595fa6bef"
+    },
+    {
+      "path": "data/human/t002/11241259.edf",
+      "source_relative_path": "t002/11241259.edf",
+      "bytes": 16267702,
+      "sha256": "8b1a4f8b0af684c0124288459568c7b962db0b1a746e19a7f09949cf15e8a952"
+    },
+    {
+      "path": "data/human/t002/dailyLog.mat",
+      "source_relative_path": "t002/dailyLog.mat",
+      "bytes": 25792,
+      "sha256": "769b0ab000cb7931f679199aa6d33f3e6347252bd6310f316b8638b7b667abe7"
+    },
+    {
+      "path": "data/human/t002/practice1.mat",
+      "source_relative_path": "t002/practice1.mat",
+      "bytes": 6270411,
+      "sha256": "5ad76328e3c6c8f5714b0297b702c330c218594a72ae450517ef5293ab6bb7a9"
+    },
+    {
+      "path": "data/human/t002/practice2.mat",
+      "source_relative_path": "t002/practice2.mat",
+      "bytes": 6257784,
+      "sha256": "5f6ac6efb584e1557210cf251df8ba93d86a56e59306fc1209fbabed24703921"
+    },
+    {
+      "path": "data/human/t002/t002_12.58.EyeCal.edf",
+      "source_relative_path": "t002/t002_12.58.EyeCal.edf",
+      "bytes": 430185,
+      "sha256": "46bbb6f67ad3859064f0d406cbf061a0e18f5ed115e7e0f3a904e4952be3c0b6"
+    },
+    {
+      "path": "data/human/t002/t002_12.58.EyeCal.mat",
+      "source_relative_path": "t002/t002_12.58.EyeCal.mat",
+      "bytes": 531070,
+      "sha256": "4be2234f205232e76ba28bbe16e3d90bca978fcf0289261201e5c98d02a154da"
+    },
+    {
+      "path": "data/human/t002/t002_12.59.t151_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "source_relative_path": "t002/t002_12.59.t151_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 16267702,
+      "sha256": "8b1a4f8b0af684c0124288459568c7b962db0b1a746e19a7f09949cf15e8a952"
+    },
+    {
+      "path": "data/human/t002/t002_12.59.t151_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "source_relative_path": "t002/t002_12.59.t151_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 22584781,
+      "sha256": "577ac8468f77e6ba83fa66077862da820bd7c6f53547cf6d2435768a33d03b85"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/dailyLog.mat",
+      "source_relative_path": "t004/2026.11.25/dailyLog.mat",
+      "bytes": 172700,
+      "sha256": "e66f273b0ab24bf0401c8ea5d892b3ae3df5bb29f1f04db87a8408a9c5696c75"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/11251243.edf",
+      "source_relative_path": "t004/2026.11.25/edf/11251243.edf",
+      "bytes": 3279851,
+      "sha256": "e825759751333aa4738a4f98703c99a3bae813f8b4e646dc72b7d5d16b48a985"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/11251503.edf",
+      "source_relative_path": "t004/2026.11.25/edf/11251503.edf",
+      "bytes": 3817276,
+      "sha256": "8d0f0d0cebfb3a2cf819d73a3c91d6e2c781450c36d179633a060c981ad721f8"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/11251525.edf",
+      "source_relative_path": "t004/2026.11.25/edf/11251525.edf",
+      "bytes": 1076695,
+      "sha256": "9c990dbccec37e1975cbb65ca3d46a20254d9bf240a7885bc396b0aa9fa206db"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/11251550.edf",
+      "source_relative_path": "t004/2026.11.25/edf/11251550.edf",
+      "bytes": 2920528,
+      "sha256": "214ff0eb42c064c77f6ea2dd56a65b8f852ff75e88c53bfb21cb8d0c3a073758"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/11251622.edf",
+      "source_relative_path": "t004/2026.11.25/edf/11251622.edf",
+      "bytes": 2668840,
+      "sha256": "141e3ed031bfeea2b5265cf55b9ce5c1f2acf494088d00721a8f8757b8a44e59"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/11251726.edf",
+      "source_relative_path": "t004/2026.11.25/edf/11251726.edf",
+      "bytes": 2990955,
+      "sha256": "a5b80067acfb17b5e848e7111928d370c7faea37edb6c7ed695d116c1220190f"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "source_relative_path": "t004/2026.11.25/edf/t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 3279851,
+      "sha256": "e825759751333aa4738a4f98703c99a3bae813f8b4e646dc72b7d5d16b48a985"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "source_relative_path": "t004/2026.11.25/edf/t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 3817276,
+      "sha256": "8d0f0d0cebfb3a2cf819d73a3c91d6e2c781450c36d179633a060c981ad721f8"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "source_relative_path": "t004/2026.11.25/edf/t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 1076695,
+      "sha256": "9c990dbccec37e1975cbb65ca3d46a20254d9bf240a7885bc396b0aa9fa206db"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "source_relative_path": "t004/2026.11.25/edf/t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 2920528,
+      "sha256": "214ff0eb42c064c77f6ea2dd56a65b8f852ff75e88c53bfb21cb8d0c3a073758"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "source_relative_path": "t004/2026.11.25/edf/t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 2668840,
+      "sha256": "141e3ed031bfeea2b5265cf55b9ce5c1f2acf494088d00721a8f8757b8a44e59"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "source_relative_path": "t004/2026.11.25/edf/t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 2990955,
+      "sha256": "a5b80067acfb17b5e848e7111928d370c7faea37edb6c7ed695d116c1220190f"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/experimental/t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "source_relative_path": "t004/2026.11.25/experimental/t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 5365300,
+      "sha256": "75aa80c972a36a5536cebb16145dfc6997e50bdf8e3372e44ebc55b7873a9481"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/experimental/t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "source_relative_path": "t004/2026.11.25/experimental/t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 7321941,
+      "sha256": "9779409a62bb24779e75a16900c05e304f4f2cc73fb4797d8b0ee8deee1a2f92"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/experimental/t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "source_relative_path": "t004/2026.11.25/experimental/t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 1751860,
+      "sha256": "998ebc51e25be900d6ff7b601035ec0a8b7549ba6de096b23c6ec6d4c1754c0c"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/experimental/t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "source_relative_path": "t004/2026.11.25/experimental/t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 5506208,
+      "sha256": "3a7f328191180ff63bd1ba3fa66c95d730b11fe41a63b41a3bcb2440d36f7cc6"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/experimental/t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "source_relative_path": "t004/2026.11.25/experimental/t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 5117520,
+      "sha256": "8cac08ea75aefbed4854df45e686cd70baa56a0a41af978c047abc6cfbc05563"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/experimental/t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "source_relative_path": "t004/2026.11.25/experimental/t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 5617730,
+      "sha256": "e5bbb85b5b4300c298f524678b1f361ee3d51f6eb52334d62f533cab2783bc20"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_12.42.EyeCal/t004_12.42.EyeCal.edf",
+      "source_relative_path": "t004/2026.11.25/t004_12.42.EyeCal/t004_12.42.EyeCal.edf",
+      "bytes": 450227,
+      "sha256": "de4a9048ce72f8c64c9bf5cd8b4b0a166999a567bcd22baf691d4e800a0ce7a1"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_12.42.EyeCal/t004_12.42.EyeCal.mat",
+      "source_relative_path": "t004/2026.11.25/t004_12.42.EyeCal/t004_12.42.EyeCal.mat",
+      "bytes": 574491,
+      "sha256": "31710f645badef291c09aa8c2a4f007bc7f2379c30182f77e7fd9017d90fbc0f"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "source_relative_path": "t004/2026.11.25/t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "bytes": 6280584,
+      "sha256": "38ce93162d0f7ef37e8eef1e386057c0412f33dc97a282e136e698ae590b9cd0"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "source_relative_path": "t004/2026.11.25/t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "bytes": 6274368,
+      "sha256": "92854e240cf15524b08190ff013a9cd0e8ff2d1aacaa625de32e26ff4a65367f"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_14.49.EyeCal/t004_14.49.EyeCal.edf",
+      "source_relative_path": "t004/2026.11.25/t004_14.49.EyeCal/t004_14.49.EyeCal.edf",
+      "bytes": 464384,
+      "sha256": "a3982149c88713464c80dbe2096040ffd202fe4aafa4775aa4b1676e1636260d"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_14.49.EyeCal/t004_14.49.EyeCal.mat",
+      "source_relative_path": "t004/2026.11.25/t004_14.49.EyeCal/t004_14.49.EyeCal.mat",
+      "bytes": 621266,
+      "sha256": "2417b55ce4f915aee3f8f0930e54f4364211f0eb4b4d1bd78b1e672ed82e51ab"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_14.58.EyeCal/t004_14.58.EyeCal.edf",
+      "source_relative_path": "t004/2026.11.25/t004_14.58.EyeCal/t004_14.58.EyeCal.edf",
+      "bytes": 491845,
+      "sha256": "050e7d335990810a856f050673a97dea6776762de8b3ce289a4a822abbb1e868"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_14.58.EyeCal/t004_14.58.EyeCal.mat",
+      "source_relative_path": "t004/2026.11.25/t004_14.58.EyeCal/t004_14.58.EyeCal.mat",
+      "bytes": 654534,
+      "sha256": "e839cd52fe18508a3d53fd0ea09db7391a8eb4d8ba7f684df579a6dda0951c6c"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_14.59.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/t004_14.59.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "source_relative_path": "t004/2026.11.25/t004_14.59.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/t004_14.59.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 343541,
+      "sha256": "cc1b90d61a6641a2a0b484d29ea86c0f2ee0decc40bc32869eabd009f8cdc2c5"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.02.EyeCal/t004_15.02.EyeCal.edf",
+      "source_relative_path": "t004/2026.11.25/t004_15.02.EyeCal/t004_15.02.EyeCal.edf",
+      "bytes": 523510,
+      "sha256": "c936d55da75b352773ad42bb2ee29dec56bed40b03ea0cd55b40198b34cfd9d9"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.02.EyeCal/t004_15.02.EyeCal.mat",
+      "source_relative_path": "t004/2026.11.25/t004_15.02.EyeCal/t004_15.02.EyeCal.mat",
+      "bytes": 699504,
+      "sha256": "50b35339a9ad250291dd8c2e301c9f9c133c6efe9f9888c7a4010784a8ab86e7"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "source_relative_path": "t004/2026.11.25/t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "bytes": 6282146,
+      "sha256": "a42e0c533933b92e144d0eb015d72f23564541a4deaeb8ade01cecee596e6e94"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "source_relative_path": "t004/2026.11.25/t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "bytes": 6280347,
+      "sha256": "e4cdaccd639e626c1414a349c6fb4a9e0dee641ef65d4405f6dff4609ebe02a2"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.24.EyeCal/t004_15.24.EyeCal.edf",
+      "source_relative_path": "t004/2026.11.25/t004_15.24.EyeCal/t004_15.24.EyeCal.edf",
+      "bytes": 472539,
+      "sha256": "e0ee900652bfc7f8e8bc1ef592d437d565099b373e265f9e90a2979617e1e92c"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.24.EyeCal/t004_15.24.EyeCal.mat",
+      "source_relative_path": "t004/2026.11.25/t004_15.24.EyeCal/t004_15.24.EyeCal.mat",
+      "bytes": 607533,
+      "sha256": "151bd8bf8dab4a86a67a84c518af71fb70b9c39bceeb143758792f8575de8ad3"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "source_relative_path": "t004/2026.11.25/t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "bytes": 6277789,
+      "sha256": "45950e90e9350f9f11003faecef2c6a26f94efa92fb0103607e445d419d57785"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "source_relative_path": "t004/2026.11.25/t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "bytes": 6256494,
+      "sha256": "2c9e6550336da6d0a6e412cf710af80330b81b2ff96ae4ea45487be1bfab2048"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.50.EyeCal/t004_15.50.EyeCal.edf",
+      "source_relative_path": "t004/2026.11.25/t004_15.50.EyeCal/t004_15.50.EyeCal.edf",
+      "bytes": 472817,
+      "sha256": "9e35296910a0510b6a4dacc4ef50aba655c6f3fe214992fa1279baf1bf5a758a"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.50.EyeCal/t004_15.50.EyeCal.mat",
+      "source_relative_path": "t004/2026.11.25/t004_15.50.EyeCal/t004_15.50.EyeCal.mat",
+      "bytes": 618336,
+      "sha256": "92e49cb7925929b6f0a6f5be933b9aadaff31d3327c74759c39133ff00bd2781"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "source_relative_path": "t004/2026.11.25/t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "bytes": 6282313,
+      "sha256": "aafcf104433621143247158068ba4e297384d4efd1a4e83c0d14a4d4831622b8"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "source_relative_path": "t004/2026.11.25/t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "bytes": 6268208,
+      "sha256": "99829569456c37539910efad80aca17063c5747617d44c5cbaeebe395c77457d"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_16.21.EyeCal/t004_16.21.EyeCal.edf",
+      "source_relative_path": "t004/2026.11.25/t004_16.21.EyeCal/t004_16.21.EyeCal.edf",
+      "bytes": 494424,
+      "sha256": "3ccf13b05c1a56e52b4dcf9baff64ef60ff204e174bc4b42101d1897209176f0"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_16.21.EyeCal/t004_16.21.EyeCal.mat",
+      "source_relative_path": "t004/2026.11.25/t004_16.21.EyeCal/t004_16.21.EyeCal.mat",
+      "bytes": 653465,
+      "sha256": "b8398b818cfc8e78f548fa3be5be42a3415d756ab9d23648571792bea8ba13b8"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "source_relative_path": "t004/2026.11.25/t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "bytes": 6288201,
+      "sha256": "0ddc72573ef4e53411f56fffbd25c028726736bcd230aed36abb76a627e03532"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "source_relative_path": "t004/2026.11.25/t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "bytes": 6273118,
+      "sha256": "86838606c898c0e0ff8e44d90c81673e21539d4211cd2172f08275aa3b119dbc"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_17.15.EyeCal/t004_17.15.EyeCal.edf",
+      "source_relative_path": "t004/2026.11.25/t004_17.15.EyeCal/t004_17.15.EyeCal.edf",
+      "bytes": 267643,
+      "sha256": "b62addf044bd91adf804a92bbbf88caccc7e90fb3c5cf830940d70dd270e5851"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_17.15.EyeCal/t004_17.15.EyeCal.mat",
+      "source_relative_path": "t004/2026.11.25/t004_17.15.EyeCal/t004_17.15.EyeCal.mat",
+      "bytes": 354657,
+      "sha256": "cc2765a4e44604a4228fd9e3401bcda8db142dbc93a05558051c67bced56df0f"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_17.25.EyeCal/t004_17.25.EyeCal.edf",
+      "source_relative_path": "t004/2026.11.25/t004_17.25.EyeCal/t004_17.25.EyeCal.edf",
+      "bytes": 444239,
+      "sha256": "368fd6747fd6627b52188dba269696c132c228e12f05d5dd4a7b16be8c62fa44"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_17.25.EyeCal/t004_17.25.EyeCal.mat",
+      "source_relative_path": "t004/2026.11.25/t004_17.25.EyeCal/t004_17.25.EyeCal.mat",
+      "bytes": 574374,
+      "sha256": "fed96ef46cdd6b0f474cbd3d932307e2693569fadb36f480d65762308d2c271d"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "source_relative_path": "t004/2026.11.25/t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "bytes": 6283611,
+      "sha256": "182387f20b86a1f39e01c49f8084090b4be813de38c63bb4a92bb67666e67745"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "source_relative_path": "t004/2026.11.25/t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "bytes": 6282589,
+      "sha256": "6226284c4af967a8da9813807e6c83a9c5f0ce0d2411637e8017a9595de00fd1"
+    },
+    {
+      "path": "data/human/t004.7z",
+      "source_relative_path": "t004.7z",
+      "bytes": 49317613,
+      "sha256": "6f47c73517deda671025293cfa4908a31f04284658efb571e972b11bca7168ce"
+    }
+  ]
+}

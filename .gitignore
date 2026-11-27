@@ -1,0 +1,13 @@
+# Generated analyses and local runtime state do not belong in the raw-data repo.
+/output/
+/reports/
+/results/
+/derived/
+/cache/
+/tmp/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
