@@ -1,0 +1,641 @@
+{
+  "schema": "cops-raw-human-data-snapshot-v1",
+  "snapshot_date": "2026-12-01",
+  "created_utc": "2026-12-01T15:07:10.514510+00:00",
+  "destination_root": "data/human",
+  "previous_manifest": "manifests/human-test-data_2026-11-27.json",
+  "file_count": 122,
+  "total_bytes": 1097500893,
+  "participant_folders": [
+    "t001",
+    "t002",
+    "t004",
+    "t005",
+    "t006",
+    "t007"
+  ],
+  "file_extensions": {
+    ".zip": 3,
+    ".edf": 41,
+    ".mat": 77,
+    ".7z": 1
+  },
+  "copy_policy": "Preserve all existing raw files unchanged; add byte-verified t005-t007 participant folders and their original received ZIP archives. Every added extracted file matches its archived original.",
+  "added_archives": [
+    "2026.11.30-20261130T192728Z-1-001.zip",
+    "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "T007_2026.11.30-20261130T235847Z-1-001.zip"
+  ],
+  "files": [
+    {
+      "path": "data/human/2026.11.30-20261130T192728Z-1-001.zip",
+      "bytes": 57303646,
+      "sha256": "aa6de399abd285b7cadd14ee4c3ce54a139a7e7712db7f68895db37ddd90d596"
+    },
+    {
+      "path": "data/human/t001/11231532.edf",
+      "bytes": 13348243,
+      "sha256": "79e61e117432ed57968b01be5adb7e2b2a1ed99e110fa3a4a91d4bfe44dc21a6"
+    },
+    {
+      "path": "data/human/t001/11231617.edf",
+      "bytes": 12245199,
+      "sha256": "35eaac7ca9fffef674575549355dff68a6eda14de9676ae71dc535da9fb70811"
+    },
+    {
+      "path": "data/human/t001/dailyLog.mat",
+      "bytes": 10498,
+      "sha256": "72b4d65c824590c2f62e601f0d1fcab71eb75bc73c05e529ba108d59271709e2"
+    },
+    {
+      "path": "data/human/t001/t001_16.16.EyeCal.edf",
+      "bytes": 472643,
+      "sha256": "283995b546912ec6577051a9ad5cfcdeb6d1054dc05432549d7875565e9184b4"
+    },
+    {
+      "path": "data/human/t001/t001_16.16.EyeCal.mat",
+      "bytes": 613123,
+      "sha256": "ea3f2f8b03c00953efa11c0434d507e86b31d033373b016d0f7458284d9adae9"
+    },
+    {
+      "path": "data/human/t001/t001_16.17.t151_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 12245199,
+      "sha256": "35eaac7ca9fffef674575549355dff68a6eda14de9676ae71dc535da9fb70811"
+    },
+    {
+      "path": "data/human/t001/t001_16.17.t151_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 20944977,
+      "sha256": "48d2a020a3d62313d6a9888bce6aef6a7687f23b1c1dde662042f791a2cef624"
+    },
+    {
+      "path": "data/human/t001/t01_15.31.EyeCal.edf",
+      "bytes": 492448,
+      "sha256": "61598783ad2bc08c12775aef565ee7acfeb4e6f6e6357af54d74cd8cfdd5bc47"
+    },
+    {
+      "path": "data/human/t001/t01_15.31.EyeCal.mat",
+      "bytes": 547112,
+      "sha256": "c55930e27abcdf1f38dde310ddb1260ea8fea36be383faeb64e50bce6e8c5ada"
+    },
+    {
+      "path": "data/human/t001/t01_15.32.t143_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1(1).mat",
+      "bytes": 17171656,
+      "sha256": "321c76ff8161406437514bca7ce60a79093b62ff9f6d06f1518da5a985fe3eb9"
+    },
+    {
+      "path": "data/human/t001/t01_15.32.t143_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 13348243,
+      "sha256": "79e61e117432ed57968b01be5adb7e2b2a1ed99e110fa3a4a91d4bfe44dc21a6"
+    },
+    {
+      "path": "data/human/t001/t01_15.32.t143_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 17170823,
+      "sha256": "0aa942c91bd5ede5fa862b2c5c2c788f709d9a2f0b58c33a0d5005811c661245"
+    },
+    {
+      "path": "data/human/t001/t01_15.45.EyeCal.mat",
+      "bytes": 603479,
+      "sha256": "00c9cc113ef080e4924ead68094858526b976310e079abdcdccebe0595fa6bef"
+    },
+    {
+      "path": "data/human/t002/11241259.edf",
+      "bytes": 16267702,
+      "sha256": "8b1a4f8b0af684c0124288459568c7b962db0b1a746e19a7f09949cf15e8a952"
+    },
+    {
+      "path": "data/human/t002/dailyLog.mat",
+      "bytes": 25792,
+      "sha256": "769b0ab000cb7931f679199aa6d33f3e6347252bd6310f316b8638b7b667abe7"
+    },
+    {
+      "path": "data/human/t002/practice1.mat",
+      "bytes": 6270411,
+      "sha256": "5ad76328e3c6c8f5714b0297b702c330c218594a72ae450517ef5293ab6bb7a9"
+    },
+    {
+      "path": "data/human/t002/practice2.mat",
+      "bytes": 6257784,
+      "sha256": "5f6ac6efb584e1557210cf251df8ba93d86a56e59306fc1209fbabed24703921"
+    },
+    {
+      "path": "data/human/t002/t002_12.58.EyeCal.edf",
+      "bytes": 430185,
+      "sha256": "46bbb6f67ad3859064f0d406cbf061a0e18f5ed115e7e0f3a904e4952be3c0b6"
+    },
+    {
+      "path": "data/human/t002/t002_12.58.EyeCal.mat",
+      "bytes": 531070,
+      "sha256": "4be2234f205232e76ba28bbe16e3d90bca978fcf0289261201e5c98d02a154da"
+    },
+    {
+      "path": "data/human/t002/t002_12.59.t151_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 16267702,
+      "sha256": "8b1a4f8b0af684c0124288459568c7b962db0b1a746e19a7f09949cf15e8a952"
+    },
+    {
+      "path": "data/human/t002/t002_12.59.t151_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 22584781,
+      "sha256": "577ac8468f77e6ba83fa66077862da820bd7c6f53547cf6d2435768a33d03b85"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/dailyLog.mat",
+      "bytes": 172700,
+      "sha256": "e66f273b0ab24bf0401c8ea5d892b3ae3df5bb29f1f04db87a8408a9c5696c75"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/11251243.edf",
+      "bytes": 3279851,
+      "sha256": "e825759751333aa4738a4f98703c99a3bae813f8b4e646dc72b7d5d16b48a985"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/11251503.edf",
+      "bytes": 3817276,
+      "sha256": "8d0f0d0cebfb3a2cf819d73a3c91d6e2c781450c36d179633a060c981ad721f8"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/11251525.edf",
+      "bytes": 1076695,
+      "sha256": "9c990dbccec37e1975cbb65ca3d46a20254d9bf240a7885bc396b0aa9fa206db"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/11251550.edf",
+      "bytes": 2920528,
+      "sha256": "214ff0eb42c064c77f6ea2dd56a65b8f852ff75e88c53bfb21cb8d0c3a073758"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/11251622.edf",
+      "bytes": 2668840,
+      "sha256": "141e3ed031bfeea2b5265cf55b9ce5c1f2acf494088d00721a8f8757b8a44e59"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/11251726.edf",
+      "bytes": 2990955,
+      "sha256": "a5b80067acfb17b5e848e7111928d370c7faea37edb6c7ed695d116c1220190f"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 3279851,
+      "sha256": "e825759751333aa4738a4f98703c99a3bae813f8b4e646dc72b7d5d16b48a985"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 3817276,
+      "sha256": "8d0f0d0cebfb3a2cf819d73a3c91d6e2c781450c36d179633a060c981ad721f8"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 1076695,
+      "sha256": "9c990dbccec37e1975cbb65ca3d46a20254d9bf240a7885bc396b0aa9fa206db"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 2920528,
+      "sha256": "214ff0eb42c064c77f6ea2dd56a65b8f852ff75e88c53bfb21cb8d0c3a073758"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 2668840,
+      "sha256": "141e3ed031bfeea2b5265cf55b9ce5c1f2acf494088d00721a8f8757b8a44e59"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/edf/t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 2990955,
+      "sha256": "a5b80067acfb17b5e848e7111928d370c7faea37edb6c7ed695d116c1220190f"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/experimental/t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 5365300,
+      "sha256": "75aa80c972a36a5536cebb16145dfc6997e50bdf8e3372e44ebc55b7873a9481"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/experimental/t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 7321941,
+      "sha256": "9779409a62bb24779e75a16900c05e304f4f2cc73fb4797d8b0ee8deee1a2f92"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/experimental/t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 1751860,
+      "sha256": "998ebc51e25be900d6ff7b601035ec0a8b7549ba6de096b23c6ec6d4c1754c0c"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/experimental/t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 5506208,
+      "sha256": "3a7f328191180ff63bd1ba3fa66c95d730b11fe41a63b41a3bcb2440d36f7cc6"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/experimental/t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 5117520,
+      "sha256": "8cac08ea75aefbed4854df45e686cd70baa56a0a41af978c047abc6cfbc05563"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/experimental/t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 5617730,
+      "sha256": "e5bbb85b5b4300c298f524678b1f361ee3d51f6eb52334d62f533cab2783bc20"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_12.42.EyeCal/t004_12.42.EyeCal.edf",
+      "bytes": 450227,
+      "sha256": "de4a9048ce72f8c64c9bf5cd8b4b0a166999a567bcd22baf691d4e800a0ce7a1"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_12.42.EyeCal/t004_12.42.EyeCal.mat",
+      "bytes": 574491,
+      "sha256": "31710f645badef291c09aa8c2a4f007bc7f2379c30182f77e7fd9017d90fbc0f"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "bytes": 6280584,
+      "sha256": "38ce93162d0f7ef37e8eef1e386057c0412f33dc97a282e136e698ae590b9cd0"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "bytes": 6274368,
+      "sha256": "92854e240cf15524b08190ff013a9cd0e8ff2d1aacaa625de32e26ff4a65367f"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_14.49.EyeCal/t004_14.49.EyeCal.edf",
+      "bytes": 464384,
+      "sha256": "a3982149c88713464c80dbe2096040ffd202fe4aafa4775aa4b1676e1636260d"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_14.49.EyeCal/t004_14.49.EyeCal.mat",
+      "bytes": 621266,
+      "sha256": "2417b55ce4f915aee3f8f0930e54f4364211f0eb4b4d1bd78b1e672ed82e51ab"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_14.58.EyeCal/t004_14.58.EyeCal.edf",
+      "bytes": 491845,
+      "sha256": "050e7d335990810a856f050673a97dea6776762de8b3ce289a4a822abbb1e868"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_14.58.EyeCal/t004_14.58.EyeCal.mat",
+      "bytes": 654534,
+      "sha256": "e839cd52fe18508a3d53fd0ea09db7391a8eb4d8ba7f684df579a6dda0951c6c"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_14.59.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/t004_14.59.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 343541,
+      "sha256": "cc1b90d61a6641a2a0b484d29ea86c0f2ee0decc40bc32869eabd009f8cdc2c5"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.02.EyeCal/t004_15.02.EyeCal.edf",
+      "bytes": 523510,
+      "sha256": "c936d55da75b352773ad42bb2ee29dec56bed40b03ea0cd55b40198b34cfd9d9"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.02.EyeCal/t004_15.02.EyeCal.mat",
+      "bytes": 699504,
+      "sha256": "50b35339a9ad250291dd8c2e301c9f9c133c6efe9f9888c7a4010784a8ab86e7"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "bytes": 6282146,
+      "sha256": "a42e0c533933b92e144d0eb015d72f23564541a4deaeb8ade01cecee596e6e94"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "bytes": 6280347,
+      "sha256": "e4cdaccd639e626c1414a349c6fb4a9e0dee641ef65d4405f6dff4609ebe02a2"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.24.EyeCal/t004_15.24.EyeCal.edf",
+      "bytes": 472539,
+      "sha256": "e0ee900652bfc7f8e8bc1ef592d437d565099b373e265f9e90a2979617e1e92c"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.24.EyeCal/t004_15.24.EyeCal.mat",
+      "bytes": 607533,
+      "sha256": "151bd8bf8dab4a86a67a84c518af71fb70b9c39bceeb143758792f8575de8ad3"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "bytes": 6277789,
+      "sha256": "45950e90e9350f9f11003faecef2c6a26f94efa92fb0103607e445d419d57785"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "bytes": 6256494,
+      "sha256": "2c9e6550336da6d0a6e412cf710af80330b81b2ff96ae4ea45487be1bfab2048"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.50.EyeCal/t004_15.50.EyeCal.edf",
+      "bytes": 472817,
+      "sha256": "9e35296910a0510b6a4dacc4ef50aba655c6f3fe214992fa1279baf1bf5a758a"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.50.EyeCal/t004_15.50.EyeCal.mat",
+      "bytes": 618336,
+      "sha256": "92e49cb7925929b6f0a6f5be933b9aadaff31d3327c74759c39133ff00bd2781"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "bytes": 6282313,
+      "sha256": "aafcf104433621143247158068ba4e297384d4efd1a4e83c0d14a4d4831622b8"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "bytes": 6268208,
+      "sha256": "99829569456c37539910efad80aca17063c5747617d44c5cbaeebe395c77457d"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_16.21.EyeCal/t004_16.21.EyeCal.edf",
+      "bytes": 494424,
+      "sha256": "3ccf13b05c1a56e52b4dcf9baff64ef60ff204e174bc4b42101d1897209176f0"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_16.21.EyeCal/t004_16.21.EyeCal.mat",
+      "bytes": 653465,
+      "sha256": "b8398b818cfc8e78f548fa3be5be42a3415d756ab9d23648571792bea8ba13b8"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "bytes": 6288201,
+      "sha256": "0ddc72573ef4e53411f56fffbd25c028726736bcd230aed36abb76a627e03532"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "bytes": 6273118,
+      "sha256": "86838606c898c0e0ff8e44d90c81673e21539d4211cd2172f08275aa3b119dbc"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_17.15.EyeCal/t004_17.15.EyeCal.edf",
+      "bytes": 267643,
+      "sha256": "b62addf044bd91adf804a92bbbf88caccc7e90fb3c5cf830940d70dd270e5851"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_17.15.EyeCal/t004_17.15.EyeCal.mat",
+      "bytes": 354657,
+      "sha256": "cc2765a4e44604a4228fd9e3401bcda8db142dbc93a05558051c67bced56df0f"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_17.25.EyeCal/t004_17.25.EyeCal.edf",
+      "bytes": 444239,
+      "sha256": "368fd6747fd6627b52188dba269696c132c228e12f05d5dd4a7b16be8c62fa44"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_17.25.EyeCal/t004_17.25.EyeCal.mat",
+      "bytes": 574374,
+      "sha256": "fed96ef46cdd6b0f474cbd3d932307e2693569fadb36f480d65762308d2c271d"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "bytes": 6283611,
+      "sha256": "182387f20b86a1f39e01c49f8084090b4be813de38c63bb4a92bb67666e67745"
+    },
+    {
+      "path": "data/human/t004/2026.11.25/t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "bytes": 6282589,
+      "sha256": "6226284c4af967a8da9813807e6c83a9c5f0ce0d2411637e8017a9595de00fd1"
+    },
+    {
+      "path": "data/human/t004.7z",
+      "bytes": 49317613,
+      "sha256": "6f47c73517deda671025293cfa4908a31f04284658efb571e972b11bca7168ce"
+    },
+    {
+      "path": "data/human/t005/2026.11.30/dailyLog.mat",
+      "bytes": 26208,
+      "sha256": "64d457667b5456303b342b4416b49c06b4288555061edd09c76bc904e6d3cdd9"
+    },
+    {
+      "path": "data/human/t005/2026.11.30/edf/11301315.edf",
+      "bytes": 20387332,
+      "sha256": "521b0da3e04c8cc6c29a07594e790f551f4c9032cea9d3607e75bc7be1ae95fb"
+    },
+    {
+      "path": "data/human/t005/2026.11.30/edf/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 20387332,
+      "sha256": "521b0da3e04c8cc6c29a07594e790f551f4c9032cea9d3607e75bc7be1ae95fb"
+    },
+    {
+      "path": "data/human/t005/2026.11.30/experimental/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 35516487,
+      "sha256": "1400afe474735b7fd5bd405cbbe7a3681452529c446f08aaaf5d821a3489fc79"
+    },
+    {
+      "path": "data/human/t005/2026.11.30/t005_13.15.EyeCal/t005_13.15.EyeCal.edf",
+      "bytes": 461927,
+      "sha256": "30c10fed44fee224246b2de612ea185fa24a417739957459cbfcde7941e110d5"
+    },
+    {
+      "path": "data/human/t005/2026.11.30/t005_13.15.EyeCal/t005_13.15.EyeCal.mat",
+      "bytes": 614729,
+      "sha256": "708d4db03e47a745ed2e4166a628fd539963a6415510b77a9e1b61dcc10ba918"
+    },
+    {
+      "path": "data/human/t005/2026.11.30/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "bytes": 5040246,
+      "sha256": "262aa30aa8d8eea7ad936c7661e23dea2dcb713f9e5d7b3100f0b4f9fec6f6af"
+    },
+    {
+      "path": "data/human/t005/2026.11.30/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "bytes": 6599977,
+      "sha256": "16967a84b9101a82a6c4e13802b20c09e09fd8bc2358c71905fba058bb388603"
+    },
+    {
+      "path": "data/human/t005/2026.11.30/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice3.mat",
+      "bytes": 6600571,
+      "sha256": "4b814b7a196b980fc523d6f12230f6957de2d054dca0d3e96d0c050ef12a3a08"
+    },
+    {
+      "path": "data/human/t005/2026.11.30/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice4.mat",
+      "bytes": 6597615,
+      "sha256": "fa07955cdd2b28e41548c1dc2741fb2f3e4111d736d7d06ebe7053389ff939b3"
+    },
+    {
+      "path": "data/human/t005/2026.11.30/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice5.mat",
+      "bytes": 6602070,
+      "sha256": "982c68a3c4bd5b0ebc50e82a502c11cfe7fc47e3924ab27f17dab019f38f6c5b"
+    },
+    {
+      "path": "data/human/t005/2026.11.30/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice6.mat",
+      "bytes": 6602611,
+      "sha256": "84a2a6f6aa369817bdf19cb0cd179ba3c8bb12701cfa2b659da0716b2f8e1b5e"
+    },
+    {
+      "path": "data/human/t005/2026.11.30/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice7.mat",
+      "bytes": 6599489,
+      "sha256": "121c78ed3d4571356fb175f2f7fc10fba0452ae2fa2b1891cd02e71db289d192"
+    },
+    {
+      "path": "data/human/t005/2026.11.30/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice8.mat",
+      "bytes": 6600168,
+      "sha256": "4ff32d6a2beb2fb96404dec06ab7e27879751c965001b0aa397b2c451a478ec0"
+    },
+    {
+      "path": "data/human/t006/T006_2026.11.30/dailyLog.mat",
+      "bytes": 26118,
+      "sha256": "97490ec5ee977b26d245fb48e2d676ce27c59f44723836c89067487bed62e528"
+    },
+    {
+      "path": "data/human/t006/T006_2026.11.30/edf/11301543.edf",
+      "bytes": 39601240,
+      "sha256": "2e3071297c3ebbbec0bb8e78055e986ccd7ed6590288422a9c3b01c08db3f1c1"
+    },
+    {
+      "path": "data/human/t006/T006_2026.11.30/edf/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 39601240,
+      "sha256": "2e3071297c3ebbbec0bb8e78055e986ccd7ed6590288422a9c3b01c08db3f1c1"
+    },
+    {
+      "path": "data/human/t006/T006_2026.11.30/experimental/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 70349403,
+      "sha256": "7b69a3ee13c86b97fc2836156a8416a7db2d8cc2d718245bc2f2c358e2a8c52e"
+    },
+    {
+      "path": "data/human/t006/T006_2026.11.30/t006_15.39.EyeCal/t006_15.39.EyeCal.edf",
+      "bytes": 450130,
+      "sha256": "99eb82f196a8f914bdfbdc04ed11f03619765568511c6e4e4d4f0a4f552e6bef"
+    },
+    {
+      "path": "data/human/t006/T006_2026.11.30/t006_15.39.EyeCal/t006_15.39.EyeCal.mat",
+      "bytes": 585234,
+      "sha256": "0c854440865abcd091367cc24b869d3b8fc57f1fcd7e0c74a368ee90377ff94d"
+    },
+    {
+      "path": "data/human/t006/T006_2026.11.30/t006_15.42.EyeCal/t006_15.42.EyeCal.edf",
+      "bytes": 449247,
+      "sha256": "6c594fcc4df08182458a8a33bd36f9655a750ed68b8e8cba25732a9ea0548068"
+    },
+    {
+      "path": "data/human/t006/T006_2026.11.30/t006_15.42.EyeCal/t006_15.42.EyeCal.mat",
+      "bytes": 573572,
+      "sha256": "93c9a60198d932b165a1184e35dae868c778138d8057ad671281cdcc0896380a"
+    },
+    {
+      "path": "data/human/t006/T006_2026.11.30/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "bytes": 5032463,
+      "sha256": "c30a63e8c5364ea246e452bd8da59120344e3361ee96576d94e0c9f6231f1bf3"
+    },
+    {
+      "path": "data/human/t006/T006_2026.11.30/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "bytes": 6594933,
+      "sha256": "c65a1fa721c260de54ed9d883b7934ffff1745884625a0adbc394799f27d5915"
+    },
+    {
+      "path": "data/human/t006/T006_2026.11.30/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice3.mat",
+      "bytes": 6593822,
+      "sha256": "56b0a2c776057f13c6eb27fe4f99e153665efb0db12e26bc65471c8857bd8133"
+    },
+    {
+      "path": "data/human/t006/T006_2026.11.30/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice4.mat",
+      "bytes": 6593973,
+      "sha256": "b489f0ddc90b1438453e71f6892030dae1070e015f358823e483238693bf9763"
+    },
+    {
+      "path": "data/human/t006/T006_2026.11.30/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice5.mat",
+      "bytes": 6586979,
+      "sha256": "cf1b22b9d32a3ffd0d1c1896ec3e163d755c34898d051c0c238f7f70fc773abc"
+    },
+    {
+      "path": "data/human/t006/T006_2026.11.30/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice6.mat",
+      "bytes": 6597060,
+      "sha256": "4a36ae9a24a4128a0b5170ce2dd7b8d178b372ea638b720fb2ebc4315f74de3d"
+    },
+    {
+      "path": "data/human/t006/T006_2026.11.30/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice7.mat",
+      "bytes": 6591417,
+      "sha256": "60d32816191add73f48a9f70561ab5f51616856795abdab48f13d77638596212"
+    },
+    {
+      "path": "data/human/t006/T006_2026.11.30/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice8.mat",
+      "bytes": 6590700,
+      "sha256": "26fb61c1003def352e7429429e67d02aef10676edf9befd722e8579db7d2cf03"
+    },
+    {
+      "path": "data/human/T006_2026.11.30-20261130T220047Z-1-001.zip",
+      "bytes": 106238261,
+      "sha256": "08039c569fc5a9b322ce9b80a7e76d2e950f320c110c2c4a01e36dbc22b109da"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/dailyLog.mat",
+      "bytes": 26256,
+      "sha256": "2629989568e75d22524cf31157cc8b98aea3c94ea82f2c659c614b63d53748e3"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/edf/11301812.edf",
+      "bytes": 26402038,
+      "sha256": "aad4f4a38ceac6e7c5c74961bda57455dab5b7fb7a981b861d56b7c881f4e6fc"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/edf/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+      "bytes": 26402038,
+      "sha256": "aad4f4a38ceac6e7c5c74961bda57455dab5b7fb7a981b861d56b7c881f4e6fc"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/experimental/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 46451961,
+      "sha256": "21f80a8d8b96a109759bf640c7e02d8a1340a26c8d7fbdfd560930bfce346355"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/t007_17.19.EyeCal/t007_17.19.EyeCal.edf",
+      "bytes": 456879,
+      "sha256": "e2369b8696adf40ecf4720e4b13fdb09b806418cc891a83afab8c937d5b21961"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/t007_17.19.EyeCal/t007_17.19.EyeCal.mat",
+      "bytes": 585481,
+      "sha256": "73867e7f5b6042ea228985faf759d3265353a11f0af30d12c473cf3c8f56a685"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/t007_17.20.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/t007_17.20.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 310328,
+      "sha256": "1215d7315e2f912695b02c49154ac45b4d1af458510f9db3e92b660e2797d45d"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/t007_18.11.EyeCal/t007_18.11.EyeCal.edf",
+      "bytes": 440960,
+      "sha256": "e329a4b09c117d3aabccdff00bd5033ed7a027e3ecc89b816117d9dc09eee52a"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/t007_18.11.EyeCal/t007_18.11.EyeCal.mat",
+      "bytes": 572657,
+      "sha256": "ae5f9113e7cce5f14afaefb655e451ac5921211f0e6f30bf460c1c8503b59936"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+      "bytes": 5097102,
+      "sha256": "f85aec347d88ccff804c4647330a8dac3e229459ec23f47255b5f2b9a2f404dc"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+      "bytes": 6660524,
+      "sha256": "33fb5ac6072bf9c62f8ad6a94fc48f7303f185e5ffcf7ef4804b14b15e07d75b"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice3.mat",
+      "bytes": 6659860,
+      "sha256": "8987087d79f00a60127a60406d7267cc3242afb39c429f44ff047338fa2c53ef"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice4.mat",
+      "bytes": 6660237,
+      "sha256": "06fcf7b1b3ddbbf3419b68d9e238b234653e5b6e77975e0023d081a776427a18"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice5.mat",
+      "bytes": 6657829,
+      "sha256": "d4732b75b64f25165845e647774e5c6638c356a058c87fa1c0c7a6f034d7ff24"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice6.mat",
+      "bytes": 6660220,
+      "sha256": "6e5a0dfa484100ac6d537c33a2c8566c5da71eaca719f8e54c382ba1de4ba069"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice7.mat",
+      "bytes": 6661678,
+      "sha256": "a9c5d069efa6ce35658ba9a7646dce982c8706f9b1b6831bfe2ccb644f025008"
+    },
+    {
+      "path": "data/human/t007/T007_2026.11.30/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice8.mat",
+      "bytes": 6662938,
+      "sha256": "608523c050287947f232e35bc7a94d8a5f127bcb8dad0094b50eb538e65484c8"
+    },
+    {
+      "path": "data/human/T007_2026.11.30-20261130T235847Z-1-001.zip",
+      "bytes": 72494378,
+      "sha256": "1c3902588c860d4665284468438b1427d8dff120d447093fd273485756299c5e"
+    }
+  ]
+}

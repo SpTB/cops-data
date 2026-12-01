@@ -42,7 +42,7 @@ if __name__ == '__main__':
     root = Path(__file__).resolve().parent
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--manifest', type=Path,
-                        default=root / 'manifests/human-test-data_2026-11-27.json')
+                        default=root / 'manifests/human-test-data_2026-12-01.json')
     args = parser.parse_args()
     count, size = verify(root, args.manifest)
     print(f'Verified {count} raw files ({size:,} bytes); every SHA-256 matches.')

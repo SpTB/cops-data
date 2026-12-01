@@ -4,7 +4,35 @@ Raw data generated with `cops-task`, for analysis in the separate
 `cops-analysis` repository. Analysis code and generated reports belong in those
 separate projects and result folders.
 
-## Current human test-data snapshot
+## Current human test-data snapshot (2026-12-01)
+
+The snapshot now includes t001, t002, t004, **t005, t006 and t007**. Participant
+folders preserve the received directory structure, task MAT files, calibration
+companions, practice files, EDF companions and original received archives.
+Every extracted t005-t007 file was checked byte-for-byte against its ZIP entry;
+all files from the previous snapshot retain their original SHA-256 hashes.
+
+After cloning or pulling, download Git LFS contents and verify the snapshot:
+
+```powershell
+git lfs install
+git lfs pull
+python verify_data.py
+```
+
+The default verifier uses `manifests/human-test-data_2026-12-01.json` and checks
+all 122 raw files, including archives. It is read-only. Human report setup
+instructions and dependencies are in the cops-analysis repository:
+`human/setup_new_pc.pdf`, `human/SETUP_NEW_PC.txt`, and
+`human/requirements-report.txt`. Generated fits and reports are separate from
+this raw-data repository.
+
+The available long t007 recording is the 18:12 run with targetRadiusDeg=2.
+Its two completed end-of-session trials with empty native gaze are preserved
+unchanged. The report pipeline keeps those records in QC/points summaries and
+excludes unobserved two-target trials from model fitting.
+
+## Earlier human test-data snapshot (2026-11-27)
 
 The 2026-11-27 snapshot copies the complete contents of the existing OneDrive
 `cops_project/data/human` folder:

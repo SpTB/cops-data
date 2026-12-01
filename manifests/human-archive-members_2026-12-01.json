@@ -1,0 +1,284 @@
+[
+  {
+    "participant": "t005",
+    "archive": "2026.11.30-20261130T192728Z-1-001.zip",
+    "member": "2026.11.30/t005_13.15.EyeCal/t005_13.15.EyeCal.mat",
+    "sha256": "708d4db03e47a745ed2e4166a628fd539963a6415510b77a9e1b61dcc10ba918"
+  },
+  {
+    "participant": "t005",
+    "archive": "2026.11.30-20261130T192728Z-1-001.zip",
+    "member": "2026.11.30/dailyLog.mat",
+    "sha256": "64d457667b5456303b342b4416b49c06b4288555061edd09c76bc904e6d3cdd9"
+  },
+  {
+    "participant": "t005",
+    "archive": "2026.11.30-20261130T192728Z-1-001.zip",
+    "member": "2026.11.30/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice7.mat",
+    "sha256": "121c78ed3d4571356fb175f2f7fc10fba0452ae2fa2b1891cd02e71db289d192"
+  },
+  {
+    "participant": "t005",
+    "archive": "2026.11.30-20261130T192728Z-1-001.zip",
+    "member": "2026.11.30/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice8.mat",
+    "sha256": "4ff32d6a2beb2fb96404dec06ab7e27879751c965001b0aa397b2c451a478ec0"
+  },
+  {
+    "participant": "t005",
+    "archive": "2026.11.30-20261130T192728Z-1-001.zip",
+    "member": "2026.11.30/t005_13.15.EyeCal/t005_13.15.EyeCal.edf",
+    "sha256": "30c10fed44fee224246b2de612ea185fa24a417739957459cbfcde7941e110d5"
+  },
+  {
+    "participant": "t005",
+    "archive": "2026.11.30-20261130T192728Z-1-001.zip",
+    "member": "2026.11.30/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice4.mat",
+    "sha256": "fa07955cdd2b28e41548c1dc2741fb2f3e4111d736d7d06ebe7053389ff939b3"
+  },
+  {
+    "participant": "t005",
+    "archive": "2026.11.30-20261130T192728Z-1-001.zip",
+    "member": "2026.11.30/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+    "sha256": "262aa30aa8d8eea7ad936c7661e23dea2dcb713f9e5d7b3100f0b4f9fec6f6af"
+  },
+  {
+    "participant": "t005",
+    "archive": "2026.11.30-20261130T192728Z-1-001.zip",
+    "member": "2026.11.30/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice6.mat",
+    "sha256": "84a2a6f6aa369817bdf19cb0cd179ba3c8bb12701cfa2b659da0716b2f8e1b5e"
+  },
+  {
+    "participant": "t005",
+    "archive": "2026.11.30-20261130T192728Z-1-001.zip",
+    "member": "2026.11.30/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+    "sha256": "16967a84b9101a82a6c4e13802b20c09e09fd8bc2358c71905fba058bb388603"
+  },
+  {
+    "participant": "t005",
+    "archive": "2026.11.30-20261130T192728Z-1-001.zip",
+    "member": "2026.11.30/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice3.mat",
+    "sha256": "4b814b7a196b980fc523d6f12230f6957de2d054dca0d3e96d0c050ef12a3a08"
+  },
+  {
+    "participant": "t005",
+    "archive": "2026.11.30-20261130T192728Z-1-001.zip",
+    "member": "2026.11.30/experimental/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+    "sha256": "1400afe474735b7fd5bd405cbbe7a3681452529c446f08aaaf5d821a3489fc79"
+  },
+  {
+    "participant": "t005",
+    "archive": "2026.11.30-20261130T192728Z-1-001.zip",
+    "member": "2026.11.30/edf/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+    "sha256": "521b0da3e04c8cc6c29a07594e790f551f4c9032cea9d3607e75bc7be1ae95fb"
+  },
+  {
+    "participant": "t005",
+    "archive": "2026.11.30-20261130T192728Z-1-001.zip",
+    "member": "2026.11.30/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice5.mat",
+    "sha256": "982c68a3c4bd5b0ebc50e82a502c11cfe7fc47e3924ab27f17dab019f38f6c5b"
+  },
+  {
+    "participant": "t005",
+    "archive": "2026.11.30-20261130T192728Z-1-001.zip",
+    "member": "2026.11.30/edf/11301315.edf",
+    "sha256": "521b0da3e04c8cc6c29a07594e790f551f4c9032cea9d3607e75bc7be1ae95fb"
+  },
+  {
+    "participant": "t006",
+    "archive": "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "member": "T006_2026.11.30/dailyLog.mat",
+    "sha256": "97490ec5ee977b26d245fb48e2d676ce27c59f44723836c89067487bed62e528"
+  },
+  {
+    "participant": "t006",
+    "archive": "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "member": "T006_2026.11.30/t006_15.39.EyeCal/t006_15.39.EyeCal.mat",
+    "sha256": "0c854440865abcd091367cc24b869d3b8fc57f1fcd7e0c74a368ee90377ff94d"
+  },
+  {
+    "participant": "t006",
+    "archive": "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "member": "T006_2026.11.30/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+    "sha256": "c65a1fa721c260de54ed9d883b7934ffff1745884625a0adbc394799f27d5915"
+  },
+  {
+    "participant": "t006",
+    "archive": "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "member": "T006_2026.11.30/t006_15.42.EyeCal/t006_15.42.EyeCal.mat",
+    "sha256": "93c9a60198d932b165a1184e35dae868c778138d8057ad671281cdcc0896380a"
+  },
+  {
+    "participant": "t006",
+    "archive": "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "member": "T006_2026.11.30/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice7.mat",
+    "sha256": "60d32816191add73f48a9f70561ab5f51616856795abdab48f13d77638596212"
+  },
+  {
+    "participant": "t006",
+    "archive": "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "member": "T006_2026.11.30/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice8.mat",
+    "sha256": "26fb61c1003def352e7429429e67d02aef10676edf9befd722e8579db7d2cf03"
+  },
+  {
+    "participant": "t006",
+    "archive": "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "member": "T006_2026.11.30/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice4.mat",
+    "sha256": "b489f0ddc90b1438453e71f6892030dae1070e015f358823e483238693bf9763"
+  },
+  {
+    "participant": "t006",
+    "archive": "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "member": "T006_2026.11.30/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice6.mat",
+    "sha256": "4a36ae9a24a4128a0b5170ce2dd7b8d178b372ea638b720fb2ebc4315f74de3d"
+  },
+  {
+    "participant": "t006",
+    "archive": "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "member": "T006_2026.11.30/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice3.mat",
+    "sha256": "56b0a2c776057f13c6eb27fe4f99e153665efb0db12e26bc65471c8857bd8133"
+  },
+  {
+    "participant": "t006",
+    "archive": "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "member": "T006_2026.11.30/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice5.mat",
+    "sha256": "cf1b22b9d32a3ffd0d1c1896ec3e163d755c34898d051c0c238f7f70fc773abc"
+  },
+  {
+    "participant": "t006",
+    "archive": "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "member": "T006_2026.11.30/t006_15.39.EyeCal/t006_15.39.EyeCal.edf",
+    "sha256": "99eb82f196a8f914bdfbdc04ed11f03619765568511c6e4e4d4f0a4f552e6bef"
+  },
+  {
+    "participant": "t006",
+    "archive": "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "member": "T006_2026.11.30/t006_15.42.EyeCal/t006_15.42.EyeCal.edf",
+    "sha256": "6c594fcc4df08182458a8a33bd36f9655a750ed68b8e8cba25732a9ea0548068"
+  },
+  {
+    "participant": "t006",
+    "archive": "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "member": "T006_2026.11.30/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+    "sha256": "c30a63e8c5364ea246e452bd8da59120344e3361ee96576d94e0c9f6231f1bf3"
+  },
+  {
+    "participant": "t006",
+    "archive": "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "member": "T006_2026.11.30/edf/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+    "sha256": "2e3071297c3ebbbec0bb8e78055e986ccd7ed6590288422a9c3b01c08db3f1c1"
+  },
+  {
+    "participant": "t006",
+    "archive": "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "member": "T006_2026.11.30/edf/11301543.edf",
+    "sha256": "2e3071297c3ebbbec0bb8e78055e986ccd7ed6590288422a9c3b01c08db3f1c1"
+  },
+  {
+    "participant": "t006",
+    "archive": "T006_2026.11.30-20261130T220047Z-1-001.zip",
+    "member": "T006_2026.11.30/experimental/t006_15.43.t155_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+    "sha256": "7b69a3ee13c86b97fc2836156a8416a7db2d8cc2d718245bc2f2c358e2a8c52e"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/dailyLog.mat",
+    "sha256": "2629989568e75d22524cf31157cc8b98aea3c94ea82f2c659c614b63d53748e3"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/t007_18.11.EyeCal/t007_18.11.EyeCal.mat",
+    "sha256": "ae5f9113e7cce5f14afaefb655e451ac5921211f0e6f30bf460c1c8503b59936"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice1.mat",
+    "sha256": "f85aec347d88ccff804c4647330a8dac3e229459ec23f47255b5f2b9a2f404dc"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice3.mat",
+    "sha256": "8987087d79f00a60127a60406d7267cc3242afb39c429f44ff047338fa2c53ef"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice6.mat",
+    "sha256": "6e5a0dfa484100ac6d537c33a2c8566c5da71eaca719f8e54c382ba1de4ba069"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice5.mat",
+    "sha256": "d4732b75b64f25165845e647774e5c6638c356a058c87fa1c0c7a6f034d7ff24"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice7.mat",
+    "sha256": "a9c5d069efa6ce35658ba9a7646dce982c8706f9b1b6831bfe2ccb644f025008"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice2.mat",
+    "sha256": "33fb5ac6072bf9c62f8ad6a94fc48f7303f185e5ffcf7ef4804b14b15e07d75b"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice8.mat",
+    "sha256": "608523c050287947f232e35bc7a94d8a5f127bcb8dad0094b50eb538e65484c8"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/instruction_practice/practice4.mat",
+    "sha256": "06fcf7b1b3ddbbf3419b68d9e238b234653e5b6e77975e0023d081a776427a18"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/t007_18.11.EyeCal/t007_18.11.EyeCal.edf",
+    "sha256": "e329a4b09c117d3aabccdff00bd5033ed7a027e3ecc89b816117d9dc09eee52a"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/t007_17.20.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1/t007_17.20.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+    "sha256": "1215d7315e2f912695b02c49154ac45b4d1af458510f9db3e92b660e2797d45d"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/t007_17.19.EyeCal/t007_17.19.EyeCal.edf",
+    "sha256": "e2369b8696adf40ecf4720e4b13fdb09b806418cc891a83afab8c937d5b21961"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/t007_17.19.EyeCal/t007_17.19.EyeCal.mat",
+    "sha256": "73867e7f5b6042ea228985faf759d3265353a11f0af30d12c473cf3c8f56a685"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/edf/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.edf",
+    "sha256": "aad4f4a38ceac6e7c5c74961bda57455dab5b7fb7a981b861d56b7c881f4e6fc"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/edf/11301812.edf",
+    "sha256": "aad4f4a38ceac6e7c5c74961bda57455dab5b7fb7a981b861d56b7c881f4e6fc"
+  },
+  {
+    "participant": "t007",
+    "archive": "T007_2026.11.30-20261130T235847Z-1-001.zip",
+    "member": "T007_2026.11.30/experimental/t007_18.12.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+    "sha256": "21f80a8d8b96a109759bf640c7e02d8a1340a26c8d7fbdfd560930bfce346355"
+  }
+]
